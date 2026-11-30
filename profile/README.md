@@ -23,7 +23,7 @@ The agent repositories include installation instructions and guidance for evalua
 
 ## Workflow automation
 
-Use the [MailChannels integration on Zapier](https://zapier.com/apps/mailchannels/integrations) to send transactional email from other applications. Published templates include [Google Forms confirmations](https://zapier.com/apps/google-forms/integrations/mailchannels/255731698/send-mailchannels-confirmation-emails-for-new-google-forms-responses) and [Stripe subscription welcome emails](https://zapier.com/apps/mailchannels/integrations/stripe/255731696/send-welcome-emails-through-mailchannels-for-new-stripe-subscriptions).
+Use the [MailChannels integration on Zapier](https://zapier.com/apps/mailchannels/integrations) to send transactional email from other applications. Published templates include [Jotform submission confirmations](https://zapier.com/apps/jotform/integrations/mailchannels/255736075/send-mailchannels-confirmation-emails-for-new-jotform-submissions) and [HubSpot new-contact notifications](https://zapier.com/apps/hubspot/integrations/mailchannels/255737760/send-mailchannels-email-notifications-for-new-hubspot-contacts).
 
 ## Hosting providers
 
